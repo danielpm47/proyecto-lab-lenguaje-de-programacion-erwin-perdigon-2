@@ -1,0 +1,34 @@
+=== SINA-V - Reporte de entrenamiento (ejemplo generado) ===
+Generado: Wed Jun 24 00:32:14 2026
+Topologia (las 3 redes): 7 -> 5 -> 3 (sigmoid / sigmoid)
+
+--- maiz ---
+  Dataset       : 600 muestras (A=180 B=180 C=150 D=90)
+  Particion     : train=420 val=89 test=91
+  Tasa aprendiz.: 0.3000
+  Epocas        : 500 / 500
+  MSE train     : 0.011559
+  MSE val       : 0.019600
+  MSE test      : 0.011279
+
+--- arroz ---
+  Dataset       : 600 muestras (A=180 B=180 C=150 D=90)
+  Particion     : train=420 val=89 test=91
+  Tasa aprendiz.: 0.3000
+  Epocas        : 500 / 500
+  MSE train     : 0.009947
+  MSE val       : 0.021566
+  MSE test      : 0.018499
+
+--- sorgo ---
+  Dataset       : 600 muestras (A=180 B=180 C=150 D=90)
+  Particion     : train=420 val=89 test=91
+  Tasa aprendiz.: 0.3000
+  Epocas        : 500 / 500
+  MSE train     : 0.012258
+  MSE val       : 0.014528
+  MSE test      : 0.012157
+
+NOTA: estos resultados provienen de datos SINTETICOS (ver
+data/README_DATASET.md). No representan precision validada con
+datos de campo reales.

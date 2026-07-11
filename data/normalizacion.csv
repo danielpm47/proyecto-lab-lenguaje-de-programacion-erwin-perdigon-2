@@ -1,0 +1,17 @@
+# SINA-V — Constantes de normalización por variable
+# Fórmula: valor_norm = (valor_crudo - min_norm) / (max_norm - min_norm)
+# Aplica IGUAL para los tres cultivos (el dominio físico es el mismo)
+# IMPORTANTE: usar SIEMPRE estos valores al cargar datos en la red neuronal
+# para garantizar que las comparaciones entre datasets sean válidas.
+#
+# Fuente de los rangos: consenso FAO / IRRI / INIA Venezuela
+# Generado con: generate_dataset.c — SINA-V v1.0
+
+variable,min_norm,max_norm,unidad,notas
+humedad_suelo,0.0,100.0,%_volumetrico,Humedad volumétrica del suelo
+temperatura,10.0,45.0,grados_C,Temperatura ambiente o superficial del suelo
+pH,3.5,9.5,adimensional,pH del suelo (escala potenciométrica)
+hora_dia,0.0,23.99,hora_decimal,9.5 = 09:30 AM
+tono_color_promedio,0.0,255.0,valor_RGB,Canal verde promedio de imagen
+textura,0.0,1.0,indice,0=heterogénea / 1=uniforme
+encharcamiento_pct,0.0,100.0,%_area,Porcentaje del área con encharcamiento visible

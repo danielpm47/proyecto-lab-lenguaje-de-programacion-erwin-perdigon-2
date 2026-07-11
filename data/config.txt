@@ -1,0 +1,9 @@
+# SINA-V — Archivo de configuracion de entrenamiento
+#
+# La topologia de red (7 entradas -> 5 ocultas -> 3 salidas) es FIJA
+# para este proyecto y NO se configura aqui (es parte de la
+# arquitectura cerrada del proyecto). Solo se configuran los
+# hiperparametros de entrenamiento.
+
+TASA_APRENDIZAJE=0.30
+EPOCAS=500
